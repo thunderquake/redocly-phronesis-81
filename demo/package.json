@@ -1,0 +1,8 @@
+{
+  "name": "cafe-sdk-demo-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node install-sdk.js && node index.js"
+  }
+}
